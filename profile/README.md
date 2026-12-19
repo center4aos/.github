@@ -1,10 +1,24 @@
-# The Center for Accessibility and Open Source
+# Center for Accessibility and Open Source
 
-The Center for Accessibility and Open Source, CAOS, aims to be the most trusted global community for resources and information at the intersection of accessibility, disability equity, and open-source.
-With the goal of enhancing access to information and opportunity for people with disabilities, the Open Source Accessibility Foundation supports accessibility efforts for open-source projects, as well as the creation and sustenance of open-source accessibility projects.
+Welcome to the Center for Accessibility and Open Source (CAOS). Most of the
+information you may want is on the [CAOS website](https://caos.org/). Please
+visit us there, and feel free to engage with our repositories as you wish.
 
-The Center for Accessibility and Open Source is a work in progress, but in the meantime, please feel free to contact us at info@caos.org.
+## What we do
 
-# Partnerships
+CAOS works where accessibility, disability equity and open source meet. We
+help open-source projects become more accessible and disability inclusive, and
+we support key open-source assistive technology projects.
 
-The Center for Accessibility & Open Source is proud to partner with the Center for Research and Education on Accessible Technology and Experiences ([CREATE](https://create.uw.edu/)) and their [A11yhood](a11yhood.org) initiative.  
+## Our repositories
+
+- [center4aos.github.io](https://github.com/center4aos/center4aos.github.io): the source for caos.org
+- [governance](https://github.com/center4aos/governance): governance documents, policies and decision records
+- [osana](https://github.com/center4aos/osana): the Open-Source Accessibility Needs Assessment, which feeds our strategic plan
+
+## Get involved
+
+- If you find an accessibility barrier or a mistake in any of our
+  repositories, please open an issue there.
+- Visit [caos.org](https://caos.org/) to subscribe to the CAOS newsletter.
+- Contact us at info@caos.org.
